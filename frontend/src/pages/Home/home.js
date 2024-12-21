@@ -37,29 +37,6 @@ import {
   Cell,
 } from "recharts";
 
-// Primary Colors
-const colors = {
-  primary: {
-    DEFAULT: "#2563EB", // Bright Blue - for main CTAs and important elements
-    light: "#3B82F6", // Light Blue - for hover states
-    dark: "#1D4ED8", // Dark Blue - for active states
-  },
-  secondary: {
-    DEFAULT: "#4B5563", // Slate Gray - for secondary text
-    light: "#9CA3AF", // Light Gray - for disabled states
-    dark: "#374151", // Dark Gray - for headings
-  },
-  accent: {
-    DEFAULT: "#F59E0B", // Amber - for accent elements and highlights
-    light: "#FBBF24", // Light Amber - for hover states
-    dark: "#D97706", // Dark Amber - for active states
-  },
-  background: {
-    primary: "#FFFFFF", // White - main background
-    secondary: "#F3F4F6", // Light Gray - secondary background
-    tertiary: "#E5E7EB", // Slightly Darker Gray - tertiary background
-  },
-};
 
 // Add this data near your other constants
 const analyticsData = {
