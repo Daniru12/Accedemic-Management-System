@@ -36,3 +36,12 @@
     transform: rotate(360deg);
   }
 }
+
+/* Add these global styles */
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
