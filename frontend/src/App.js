@@ -1,5 +1,5 @@
-import './App.css';
-import UniversityLanding from './pages/Home/home';
+import "./App.css";
+import UniversityLanding from "./pages/Home/home";
 
 function App() {
   return (
