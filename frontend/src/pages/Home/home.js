@@ -707,46 +707,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* Footer */}
-      <footer className="bg-secondary-dark text-background-primary py-12">
-        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-3 gap-12">
-          <div>
-            <h3 className="text-lg font-semibold mb-4">Contact Us</h3>
-            <div className="space-y-2">
-              <p>Email: contact@uniconnect.edu</p>
-              <p>Phone: (555) 123-4567</p>
-              <p>Address: 123 University Ave</p>
-            </div>
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold mb-4">Quick Links</h3>
-            <div className="space-y-2">
-              <a href="/privacy" className="block hover:text-gray-300">
-                Privacy Policy
-              </a>
-              <a href="/terms" className="block hover:text-gray-300">
-                Terms of Service
-              </a>
-              <a href="/faq" className="block hover:text-gray-300">
-                FAQ
-              </a>
-            </div>
-          </div>
-          <div>
-            <h3 className="text-lg font-semibold mb-4">Follow Us</h3>
-            <div className="flex gap-4">
-              <Facebook className="w-6 h-6" />
-              <Twitter className="w-6 h-6" />
-              <Instagram className="w-6 h-6" />
-              <Linkedin className="w-6 h-6" />
-            </div>
-          </div>
-        </div>
-        <div className="text-center mt-12 text-gray-400">
-          © 2023 UniConnect. All rights reserved.
-        </div>
-      </footer>
     </div>
   );
 }
