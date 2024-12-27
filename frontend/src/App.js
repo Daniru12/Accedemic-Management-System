@@ -8,19 +8,22 @@ import {
 import UniversityLanding from "./pages/Home/home";
 import DashboardPage from "./pages/Admin/admindashboad";
 import Header from "./components/Header";
+import Footer from "./components/Footer";
 
 // Create a wrapper component to handle header visibility
 function AppContent() {
   const location = useLocation();
-  const isAdminRoute = location.pathname.startsWith("/admin");
 
   return (
-    <div className="App">
-      <Header />
-      <Routes>
-        <Route path="/" element={<UniversityLanding />} />
-        <Route path="/admin/dashboard" element={<DashboardPage />} />
-      </Routes>
+    <div className="App flex flex-col min-h-screen">
+      {<Header />}
+      <main className="flex-grow">
+        <Routes>
+          <Route path="/" element={<UniversityLanding />} />
+          <Route path="/admin/dashboard" element={<DashboardPage />} />
+        </Routes>
+      </main>
+      {<Footer />}
     </div>
   );
 }
