@@ -1,9 +1,17 @@
 import React, { useState } from "react";
 import { ChevronDown, LogOut, User, Settings } from "lucide-react";
+import { Link, useNavigate } from "react-router-dom"; // Import Link and useNavigate
 
 export default function Header() {
   const [isProfileDropdownOpen, setIsProfileDropdownOpen] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const navigate = useNavigate(); // useNavigate hook for programmatic navigation
+
+  const handleLogout = () => {
+    // Clear authentication data (e.g., localStorage, sessionStorage, or context)
+    localStorage.removeItem("isAuthenticated"); // Example: remove the "isAuthenticated" item
+    navigate("/login"); // Redirect to login page
+  };
 
   return (
     <>
@@ -125,13 +133,13 @@ export default function Header() {
                   Settings
                 </a>
                 <hr className="my-2" />
-                <button
-                  onClick={() => console.log("Logout clicked")}
+                <Link
+                  to="/login" // Link to the login page
                   className="flex items-center gap-2 px-4 py-2 text-red-600 hover:bg-gray-50 transition-colors w-full text-left"
                 >
                   <LogOut className="w-4 h-4" />
                   Logout
-                </button>
+                </Link>
               </div>
             )}
           </div>
@@ -204,3 +212,4 @@ export default function Header() {
     </>
   );
 }
+
