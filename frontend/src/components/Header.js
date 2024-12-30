@@ -181,7 +181,7 @@ export default function Header() {
               Events
             </a>
             <a
-              href="/about"
+              href="/about-us"
               className="block py-2 text-gray-600 hover:text-gray-900 no-underline"
             >
               About
