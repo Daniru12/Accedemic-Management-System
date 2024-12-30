@@ -35,7 +35,7 @@ export default function Header() {
             Events
           </a>
           <a
-            href="/about"
+            href="/about-us"
             className="text-gray-600 hover:text-gray-900 transition-colors no-underline"
           >
             About

@@ -7,6 +7,7 @@ import {
 } from "react-router-dom";
 import UniversityLanding from "./pages/Home/home";
 import DashboardPage from "./pages/Admin/admindashboad";
+import AboutUs from "./pages/AboutUs/about";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 
@@ -21,6 +22,7 @@ function AppContent() {
         <Routes>
           <Route path="/" element={<UniversityLanding />} />
           <Route path="/admin/dashboard" element={<DashboardPage />} />
+          <Route path="/about-us" element={<AboutUs />} />
         </Routes>
       </main>
       {<Footer />}
