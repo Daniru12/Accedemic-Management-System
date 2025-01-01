@@ -69,10 +69,10 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="/blog"
+                  href="/faq"
                   className="text-gray-400 hover:text-white transition-colors"
                 >
-                  Blog
+                  FAQ
                 </a>
               </li>
               <li>
