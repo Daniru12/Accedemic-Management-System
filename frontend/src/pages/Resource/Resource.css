@@ -1,0 +1,98 @@
+/* Resource.css */
+
+.header {
+    font-family: Arial, sans-serif;
+    padding-left: 0rem; 
+    padding-right: 5rem;
+    padding-top: 0rem;
+   
+  }
+
+  
+  .container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%; /* Set height to 100% viewport height for fullscreen */
+    background: #c8bbbb;
+    padding-top: 3rem; /* Add padding-top to create space above the header */
+    padding-bottom: 5rem;
+    padding-left: 0rem;
+  }
+  
+  .backone {
+    background:#c8bbbb;
+    
+  }
+  
+  .main-content {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background: #ffffffa2;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-image: url(https://fastly.picsum.photos/id/4/5000/3333.jpg?hmac=ghf06FdmgiD0-G4c9DdNM8RnBIN7BO0-ZGEw47khHP4);
+  }
+  
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    width: 300px;
+  }
+  
+  .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #dadac5;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+    font-weight: bold;
+  }
+  
+  .card:hover {
+    transform: scale(1.05);
+  }
+  
+  .card img {
+    width: 60px;
+    margin-bottom: 1rem;
+  }
+  
+  .card h3 {
+    font-size: 16px;
+    color: #333;
+  }
+  
+  .main-card {
+    grid-column: span 2;
+    background: #b6ea6f;
+    color: #fff;
+  }
+  
+  .image-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .image-section {
+    width: 60%; /* Adjust the percentage to reduce the width */
+    height: auto; /* Maintains the aspect ratio */
+    border-radius: 8px; /* Optional: Rounds the corners */
+    margin-top: 20px; /* Keeps the spacing */
+    box-shadow: 0px 4px 6px rgba(195, 179, 179, 0.653); /* Adds some shadow for styling */
+  }
+  
+  .main-image {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
