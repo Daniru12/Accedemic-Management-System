@@ -47,7 +47,7 @@ const DashboardPage = () => {
       {/* Sidebar / Navigation Bar */}
       <div style={{ width: "20%", background: "#343a40", color: "#fff", minHeight: "100vh", padding: "1rem" }}>
         <h4 style={{ color: "#fff", marginBottom: "2rem" }}>Xtreme</h4>
-       
+       {/* Sidebar / Navigation Bar */}
         <Button
           color="danger"
           className="mt-4"
