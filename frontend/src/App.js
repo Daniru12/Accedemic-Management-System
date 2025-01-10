@@ -15,6 +15,7 @@ import AboutUs from "./pages/AboutUs/about";
 import FAQ from "./pages/FAQ/FAQ";
 import Resource from "./pages/Resource/Resource";
 import UserProfile from "./pages/UserProfile/profile";
+import Contact from "./pages/contactus/contact";
 
 
 // Create a wrapper component to handle header/footer visibility
@@ -38,6 +39,7 @@ function AppContent() {
           <Route path="/faq" element={<FAQ />} /> 
           <Route path="/resource" element={<Resource/>}/>
           <Route path="/profile" element={<UserProfile/>}/>
+          <Route path="/contact" element={<Contact/>}/>
         </Routes>
       </main>
       {/* Conditionally render Footer */}
